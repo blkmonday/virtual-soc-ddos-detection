@@ -70,7 +70,7 @@ DASH_BIND      = "0.0.0.0"
 DASH_PORT      = 8050
 
 OWNER  = "Jai Barber"
-COURSE = "CMPS 450B Capstone"
+COURSE = "Senior Capstone"
 
 # ----------------------------- shared state ------------------------------
 lock          = threading.Lock()
